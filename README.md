@@ -41,7 +41,7 @@ Updates kommen danach automatisch beim Einloggen (oder über „Aktualisieren“
 </tr>
 <tr>
 <td width="80" align="center"><img src="icons/HealthBars.png" width="72" alt="EorzeaCore - Health Bars"></td><td><b>EorzeaCore&nbsp;-&#8288;&nbsp;Health&nbsp;Bars</b>&nbsp;<code>1.0.11</code><br>Lebensbalken über jedem Gegner in neuen Designs - mit Schadenszahlen</td>
-<td width="80" align="center"><img src="icons/PvpBoard.png" width="72" alt="EorzeaCore - PvP"></td><td><b>EorzeaCore&nbsp;-&#8288;&nbsp;PvP</b>&nbsp;<code>1.0.3</code><br>Dein PvP auf einen Blick - Serie, Wolfsmarken, Rang und Matches</td>
+<td width="80" align="center"><img src="icons/PvpBoard.png" width="72" alt="EorzeaCore - PvP"></td><td><b>EorzeaCore&nbsp;-&#8288;&nbsp;PvP</b>&nbsp;<code>1.0.4</code><br>Dein PvP auf einen Blick - Serie, Wolfsmarken, Rang und Matches</td>
 </tr>
 </table>
 
@@ -90,6 +90,6 @@ Updates then arrive automatically when you log in (or via “Update” in the pl
 </tr>
 <tr>
 <td width="80" align="center"><img src="icons/HealthBars.png" width="72" alt="EorzeaCore - Health Bars"></td><td><b>EorzeaCore&nbsp;-&#8288;&nbsp;Health&nbsp;Bars</b>&nbsp;<code>1.0.11</code><br>Health bars above every enemy in new designs - with damage numbers</td>
-<td width="80" align="center"><img src="icons/PvpBoard.png" width="72" alt="EorzeaCore - PvP"></td><td><b>EorzeaCore&nbsp;-&#8288;&nbsp;PvP</b>&nbsp;<code>1.0.3</code><br>Your PvP at a glance - series, Wolf Marks, rank and matches</td>
+<td width="80" align="center"><img src="icons/PvpBoard.png" width="72" alt="EorzeaCore - PvP"></td><td><b>EorzeaCore&nbsp;-&#8288;&nbsp;PvP</b>&nbsp;<code>1.0.4</code><br>Your PvP at a glance - series, Wolf Marks, rank and matches</td>
 </tr>
 </table>
