@@ -261,5 +261,34 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Dluuufffey/EorzeaCore/main/plugins/HealthBars.zip",
     "LastUpdate": 1795274379,
     "DownloadCount": 0
+  },
+  {
+    "Author": "D. Luuuffy",
+    "Name": "EorzeaCore - PvP",
+    "InternalName": "PvpBoard",
+    "AssemblyVersion": "1.0.0.0",
+    "Punchline": "Your PvP at a glance - series, Wolf Marks, Crystalline Conflict rank, your matches and a reward wishlist; never miss a queue pop. / Dein PvP auf einen Blick - Serie, Wolfsmarken, Kristallkonflikt-Rang, deine Matches und eine Belohnungs-Wunschliste; keine Warteschlange mehr verpassen.",
+    "Description": "Overview: PvP series level with EXP bar and unclaimed rewards, PvP rank, Wolf Marks and Trophy Crystals with their cap, Crystalline Conflict rank and season, Frontline and Rival Wings results, daily Frontline challenge. Matches: every Crystalline Conflict, Frontline and Rival Wings match is noted automatically - mode, job, result, Wolf Marks and series EXP gained - with win rates per job and mode. Rewards: everything from the Wolf Mark and Trophy Crystal shops, mark what you want and see how many matches are still missing. Queue pop: sound, flashing window and optional automatic accept. /pvp\nLanguage: English or German (settings or /pvp german).\n\nDeutsch:\nÜbersicht: PvP-Serie mit EXP-Leiste und nicht abgeholten Belohnungen, PvP-Rang, Wolfsmarken und Trophäenkristalle mit Obergrenze, Kristallkonflikt-Rang und Saison, Ergebnisse in Front und Rival Wings, Tagesherausforderung Front. Matches: jedes Match in Kristallkonflikt, Front und Rival Wings wird automatisch notiert - Modus, Job, Ergebnis, Wolfsmarken und Serien-EXP - mit Siegquote pro Job und Modus. Belohnungen: alles aus den Wolfsmarken- und Trophäenkristall-Läden, markier, was du willst, und sieh, wie viele Matches noch fehlen. Warteschlange: Ton, blinkendes Fenster und auf Wunsch automatisch annehmen. /pvp\nSprache: Deutsch oder Englisch (Einstellungen oder /pvp englisch).",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "Tags": [
+      "pvp",
+      "crystalline conflict",
+      "frontline",
+      "wolf marks",
+      "series"
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/Dluuufffey/EorzeaCore/main/icons/PvpBoard.png",
+    "RepoUrl": "https://github.com/Dluuufffey/EorzeaCore",
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Dluuufffey/EorzeaCore/main/plugins/PvpBoard.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Dluuufffey/EorzeaCore/main/plugins/PvpBoard.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Dluuufffey/EorzeaCore/main/plugins/PvpBoard.zip",
+    "LastUpdate": 1796721858,
+    "DownloadCount": 0
   }
 ]
