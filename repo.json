@@ -266,7 +266,7 @@
     "Author": "D. Luuuffy",
     "Name": "EorzeaCore - PvP",
     "InternalName": "PvpBoard",
-    "AssemblyVersion": "1.0.4.0",
+    "AssemblyVersion": "1.0.5.0",
     "Punchline": "Your PvP at a glance - series, Wolf Marks, Crystalline Conflict rank, your matches and a reward wishlist; never miss a queue pop. / Dein PvP auf einen Blick - Serie, Wolfsmarken, Kristallkonflikt-Rang, deine Matches und eine Belohnungs-Wunschliste; keine Warteschlange mehr verpassen.",
     "Description": "Overview: PvP series level with EXP bar, how many matches are left to the next level and a button that opens the Series Malmstones window (collect rewards), PvP rank, Wolf Marks and Trophy Crystals with their cap, Crystalline Conflict rank and season with a button to queue for a casual match, Frontline and Rival Wings results, daily Frontline challenge. Matches: every Crystalline Conflict, Frontline and Rival Wings match is noted automatically - mode, job, result, Wolf Marks and series EXP gained - with win rates per job and mode. Rewards: everything from the Wolf Mark and Trophy Crystal shops, mark what you want and see how many matches are still missing. Mini bar: series bar and matches to the next level right in the game, during PvP or always. Queue pop: sound, flashing window, optional automatic accept and queueing again right after the match. /pvp\nLanguage: English or German (settings or /pvp german).\n\nDeutsch:\nÜbersicht: PvP-Serie mit EXP-Leiste, wie viele Matches bis zur nächsten Stufe fehlen, und Knopf zum Fenster Serien-Meilensteine (Belohnungen abholen), PvP-Rang, Wolfsmarken und Trophäenkristalle mit Obergrenze, Kristallkonflikt-Rang und Saison mit Knopf zum direkten Anmelden fürs Freie Spiel, Ergebnisse in Front und Rival Wings, Tagesherausforderung Front. Matches: jedes Match in Kristallkonflikt, Front und Rival Wings wird automatisch notiert - Modus, Job, Ergebnis, Wolfsmarken und Serien-EXP - mit Siegquote pro Job und Modus. Belohnungen: alles aus den Wolfsmarken- und Trophäenkristall-Läden, markier, was du willst, und sieh, wie viele Matches noch fehlen. Mini-Leiste: Serien-Balken und Matches bis zur nächsten Stufe direkt im Spiel, bei PvP oder immer. Warteschlange: Ton, blinkendes Fenster, auf Wunsch automatisch annehmen und nach dem Match gleich wieder anmelden. /pvp\nSprache: Deutsch oder Englisch (Einstellungen oder /pvp englisch).",
     "ApplicableVersion": "any",
@@ -288,7 +288,36 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Dluuufffey/EorzeaCore/main/plugins/PvpBoard.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Dluuufffey/EorzeaCore/main/plugins/PvpBoard.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Dluuufffey/EorzeaCore/main/plugins/PvpBoard.zip",
-    "LastUpdate": 1796755907,
+    "LastUpdate": 1796978627,
+    "DownloadCount": 0
+  },
+  {
+    "Author": "D. Luuuffy",
+    "Name": "EorzeaCore - Gold Saucer",
+    "InternalName": "SaucerRunner",
+    "AssemblyVersion": "1.0.0.0",
+    "Punchline": "Every GATE on its own, Keybound Brawler in between. / Alle GATEs von selbst, dazwischen Keybound Brawler.",
+    "Description": "Goes to every GATE in the Gold Saucer by itself, joins and plays: Air Force One (aims and shoots), Any Way the Wind Blows (safe spot), The Slice Is Right (BossMod dodges), Leap of Faith (in and out for the smallest reward), Cliffhanger (experimental). In between it plays Keybound Brawler in Keybound Square - solo only, rounds with other players are left - and stops in time for the next GATE. Shows the upcoming GATEs. Needs vnavmesh, Mapping the Realm (between the Gold Saucer and Keybound Square) and BossMod (The Slice Is Right). /saucer, /saucer start, /saucer stop\nParts are based on Saucy (c) 2023 Puni.sh, BSD-3-Clause.\nLanguage: English or German (settings or /saucer german).\n\nDeutsch:\nGeht von selbst zu jedem GATE im Gold Saucer, meldet sich an und spielt: Air Force One (zielt und schießt), Any Way the Wind Blows (sichere Stelle), The Slice Is Right (BossMod weicht aus), Leap of Faith (rein und raus für die kleinste Belohnung), Cliffhanger (versuchsweise). Dazwischen spielt es Keybound Brawler im Keybound Square - nur allein, Runden mit anderen Spielern werden verlassen - und hört rechtzeitig vor dem nächsten GATE auf. Zeigt die nächsten GATEs. Braucht vnavmesh, Mapping the Realm (zwischen Gold Saucer und Keybound Square) und BossMod (The Slice Is Right). /saucer, /saucer start, /saucer stop\nTeile basieren auf Saucy (c) 2023 Puni.sh, BSD-3-Clause.\nSprache: Deutsch oder Englisch (Einstellungen oder /saucer englisch).",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "Tags": [
+      "gold saucer",
+      "gate",
+      "mgp",
+      "keybound brawler",
+      "air force one"
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/Dluuufffey/EorzeaCore/main/icons/SaucerRunner.png",
+    "RepoUrl": "https://github.com/Dluuufffey/EorzeaCore",
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Dluuufffey/EorzeaCore/main/plugins/SaucerRunner.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Dluuufffey/EorzeaCore/main/plugins/SaucerRunner.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Dluuufffey/EorzeaCore/main/plugins/SaucerRunner.zip",
+    "LastUpdate": 1796978627,
     "DownloadCount": 0
   }
 ]
