@@ -295,7 +295,7 @@
     "Author": "D. Luuuffy",
     "Name": "EorzeaCore - Gold Saucer",
     "InternalName": "SaucerRunner",
-    "AssemblyVersion": "1.0.5.0",
+    "AssemblyVersion": "1.0.7.0",
     "Punchline": "Every GATE on its own, Keybound Brawler in between. / Alle GATEs von selbst, dazwischen Keybound Brawler.",
     "Description": "Goes to every GATE in the Gold Saucer by itself, joins and plays: Air Force One (aims and shoots), Any Way the Wind Blows (safe spot), The Slice Is Right (BossMod dodges), Leap of Faith (in and out for the smallest reward), Cliffhanger (experimental). In between it plays Keybound Brawler in Keybound Square at a human typing pace and stops in time for the next GATE. Shows the upcoming GATEs. Needs vnavmesh, Mapping the Realm (between the Gold Saucer and Keybound Square) and BossMod (The Slice Is Right). /saucer, /saucer start, /saucer stop\nParts are based on Saucy (c) 2023 Puni.sh, BSD-3-Clause.\nLanguage: English or German (settings or /saucer german).\n\nDeutsch:\nGeht von selbst zu jedem GATE im Gold Saucer, meldet sich an und spielt: Air Force One (zielt und schießt), Any Way the Wind Blows (sichere Stelle), The Slice Is Right (BossMod weicht aus), Leap of Faith (rein und raus für die kleinste Belohnung), Cliffhanger (versuchsweise). Dazwischen spielt es Keybound Brawler im Keybound Square im Tipptempo eines Menschen und hört rechtzeitig vor dem nächsten GATE auf. Zeigt die nächsten GATEs. Braucht vnavmesh, Mapping the Realm (zwischen Gold Saucer und Keybound Square) und BossMod (The Slice Is Right). /saucer, /saucer start, /saucer stop\nTeile basieren auf Saucy (c) 2023 Puni.sh, BSD-3-Clause.\nSprache: Deutsch oder Englisch (Einstellungen oder /saucer englisch).",
     "ApplicableVersion": "any",
@@ -317,7 +317,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Dluuufffey/EorzeaCore/main/plugins/SaucerRunner.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Dluuufffey/EorzeaCore/main/plugins/SaucerRunner.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Dluuufffey/EorzeaCore/main/plugins/SaucerRunner.zip",
-    "LastUpdate": 1796988709,
+    "LastUpdate": 1796990977,
     "DownloadCount": 0
   }
 ]
