@@ -325,7 +325,7 @@
     "Author": "D. Luuuffy",
     "Name": "EorzeaCore - Mount Glamour",
     "InternalName": "MountGlamour",
-    "AssemblyVersion": "1.1.0.0",
+    "AssemblyVersion": "1.1.1.0",
     "Punchline": "A glamour for your mount and your look: ride your real mount looking like any other, and turn into any enemy or boss - also visible to friends with the plugin. / Glamour für Reittier und Aussehen: Dein Reittier sieht aus wie jedes andere, und du verwandelst dich in jeden Gegner und Boss - auch für Freunde mit dem Plugin.",
     "Description": "A glamour for your mount and your look - like Glamourer, just for mounts and monsters:\n• Mounts: pick any mount (also ones you do not have) - whenever you really ride, your mount looks like it, with its riding pose. Hover = preview on your character\n• Transformation: turn into any enemy or boss - thousands from the game data with search, a boss filter and favorites, or simply into the enemy you are targeting. In combat and while riding you are yourself for a moment, then it continues on its own\n• Other players with this plugin see your glamour mount and your transformation, and you see theirs - everyone else sees you as always\n• Only the look changes: you keep riding your real mount (flying, seats) and keep your character\n• Filters for unlocked and not yet unlocked mounts, favorites with right-click\n\n/mountglamour or /reittier opens the window · on/off · <name> = choose a mount · target = turn into your target · back = turn back\nLanguage: English or German (window or /mountglamour english).\n\nDeutsch:\nGlamour für Reittier und Aussehen - wie Glamourer, nur für Reittiere und Monster:\n• Reittiere: Such dir ein beliebiges Reittier aus (auch welche, die du nicht hast) - sobald du wirklich aufsteigst, sieht dein Reittier so aus, mit seiner Sitzhaltung. Maus drüber = Vorschau an deinem Charakter\n• Verwandlung: Werde zu jedem Gegner oder Boss - tausende aus den Spieldaten mit Suche, Boss-Filter und Favoriten, oder einfach zu dem Gegner, den du im Ziel hast. Im Kampf und beim Reiten bist du kurz du selbst, danach geht es von selbst weiter\n• Andere mit diesem Plugin sehen dein Glamour-Reittier und deine Verwandlung und du ihre - alle anderen sehen dich wie immer\n• Es ändert sich nur das Aussehen: Du reitest weiter dein echtes Reittier (Fliegen, Plätze) und bleibst dein Charakter\n• Filter für freigeschaltete und noch nicht freigeschaltete Reittiere, Favoriten mit Rechtsklick\n\n/reittier oder /mountglamour öffnet das Fenster · an/aus · <Name> = Reittier auswählen · ziel = in dein Ziel verwandeln · zurück = zurückverwandeln\nSprache: Deutsch oder Englisch (Fenster oder /reittier englisch).",
     "ApplicableVersion": "any",
@@ -350,7 +350,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Dluuufffey/EorzeaCore/main/plugins/MountGlamour.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Dluuufffey/EorzeaCore/main/plugins/MountGlamour.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Dluuufffey/EorzeaCore/main/plugins/MountGlamour.zip",
-    "LastUpdate": 1797618272,
+    "LastUpdate": 1797619455,
     "DownloadCount": 0
   }
 ]
