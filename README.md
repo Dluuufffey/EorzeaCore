@@ -45,7 +45,7 @@ Updates kommen danach automatisch beim Einloggen (oder über „Aktualisieren“
 </tr>
 <tr>
 <td width="80" align="center"><img src="icons/SaucerRunner.png" width="72" alt="EorzeaCore - Gold Saucer"></td><td><b>EorzeaCore&nbsp;-&#8288;&nbsp;Gold&nbsp;Saucer</b>&nbsp;<code>1.3.10</code><br>Alle GATEs, Cactpot und Modebericht von selbst, dazwischen Keybound Brawler oder Triple Triad</td>
-<td width="80" align="center"><img src="icons/MountGlamour.png" width="72" alt="EorzeaCore - Mount Glamour"></td><td><b>EorzeaCore&nbsp;-&#8288;&nbsp;Mount&nbsp;Glamour</b>&nbsp;<code>1.1.8</code><br>Glamour für Reittier und Aussehen - jedes Reittier zeigen und in jeden Gegner oder Boss verwandeln</td>
+<td width="80" align="center"><img src="icons/MountGlamour.png" width="72" alt="EorzeaCore - Mount Glamour"></td><td><b>EorzeaCore&nbsp;-&#8288;&nbsp;Mount&nbsp;Glamour</b>&nbsp;<code>1.1.9</code><br>Glamour für Reittier und Aussehen - jedes Reittier zeigen und in jeden Gegner oder Boss verwandeln</td>
 </tr>
 </table>
 
@@ -98,6 +98,6 @@ Updates then arrive automatically when you log in (or via “Update” in the pl
 </tr>
 <tr>
 <td width="80" align="center"><img src="icons/SaucerRunner.png" width="72" alt="EorzeaCore - Gold Saucer"></td><td><b>EorzeaCore&nbsp;-&#8288;&nbsp;Gold&nbsp;Saucer</b>&nbsp;<code>1.3.10</code><br>Every GATE, Cactpot and Fashion Report on its own, Keybound Brawler or Triple Triad in between</td>
-<td width="80" align="center"><img src="icons/MountGlamour.png" width="72" alt="EorzeaCore - Mount Glamour"></td><td><b>EorzeaCore&nbsp;-&#8288;&nbsp;Mount&nbsp;Glamour</b>&nbsp;<code>1.1.8</code><br>A glamour for your mount and your look - show any mount and turn into any enemy or boss</td>
+<td width="80" align="center"><img src="icons/MountGlamour.png" width="72" alt="EorzeaCore - Mount Glamour"></td><td><b>EorzeaCore&nbsp;-&#8288;&nbsp;Mount&nbsp;Glamour</b>&nbsp;<code>1.1.9</code><br>A glamour for your mount and your look - show any mount and turn into any enemy or boss</td>
 </tr>
 </table>
